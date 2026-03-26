@@ -1,0 +1,14 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Local configuration and data
+.env
+data/*.txt
+config/blacklist.json
+
+# Playwright/Browser artifacts
+.pytest_cache/
+test-results/
+ms-playwright/
