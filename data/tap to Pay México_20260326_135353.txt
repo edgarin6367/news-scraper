@@ -1,0 +1,56 @@
+TOPIC: tap to Pay México
+==============================
+
+SOURCE 1: https://www.apple.com/mx/newsroom/2026/03/apple-brings-tap-to-pay-on-iphone-to-mexico/
+--------------------
+Apple anunció hoy que Tap to Pay en el iPhone ya está disponible en México, lo que permite a los comerciantes de ese país usar el iPhone para aceptar pagos sin contacto en persona de manera muy fácil y segura. Tap to Pay en el iPhone trabaja en colaboración con plataformas de cobros, desarrolladores de apps y redes de pagos para que negocios de todos los tamaños cuenten con un sistema de cobro sin contacto sencillo con tarjetas de débito y crédito, Apple Pay y otras carteras digitales. Todo con tan sólo un iPhone y una app de iOS habilitada, sin necesidad de hardware o terminales de pago adicionales.1
+Con Tap to Pay en el iPhone, los comercios pueden aceptar pagos sin contacto mediante apps de iOS compatibles en los modelos de iPhone Xs o posteriores con la última versión de iOS instalada. Para finalizar la compra, el comerciante sólo tiene que pedir al cliente que acerque al iPhone su tarjeta de débito o crédito, iPhone, Apple Watch o cartera digital, y el pago se realiza de forma segura usando la tecnología NFC.2 No se necesita hardware adicional, así que se pueden aceptar pagos dondequiera que esté el negocio.
+Con el fin de ofrecer Tap to Pay en el iPhone, Apple trabaja codo a codo con diferentes plataformas de cobro y desarrolladores de apps dentro de la industria del comercio y los pagos. Los desarrolladores y las plataformas de cobro pueden integrar Tap to Pay en el iPhone en sus apps de iOS, para así poner en manos de los comerciantes una opción práctica y segura a la hora de cobrar.
+A partir de hoy, Adyen, Clip, Mercado Pago y Visa Acceptance Platform serán las primeras plataformas en México en ofrecer Tap to Pay en el iPhone, para que negocios de todos los tamaños y rubros, desde transporte y venta minorista hasta comida, bebida, belleza y servicios profesionales, puedan ofrecer la opción de Tap to Pay en el iPhone como método para finalizar una compra.
+Tap to Pay en el iPhone es compatible con Apple Pay y otras carteras digitales, así como tarjetas de débito y crédito sin contacto de las principales redes de pagos, como American Express, Mastercard y Visa.
+La privacidad es uno de los eslabones fundamentales en el diseño y desarrollo de todas las funcionalidades de pago de Apple. Cuando los usuarios usan Tap to Pay en el iPhone, los datos del pago quedan protegidos por la misma tecnología responsable de la seguridad y privacidad de Apple Pay. Todas las transacciones realizadas con Tap to Pay en el iPhone se encriptan y procesan usando el Secure Element, y Apple jamás recibe información sobre el producto que se está comprando ni quién efectúa la compra. Apple no almacena números de tarjetas de crédito ni información sobre las transacciones en el dispositivo o en los servidores de Apple, por lo que tanto comerciantes como clientes tienen la garantía de que su información está a salvo.3
++1 954-4780609
+
+==============================
+
+SOURCE 2: https://www.adn40.mx/es-tendencia/2026-03-26/como-funciona-tap-to-pay-apple-iphone-mexico/
+--------------------
+Al ingresar reconoces estar de acuerdo con el Aviso de Privacidad
+Desde el pasado martes 24 de marzo, Apple lanzó "Tap to Pay" en México, una herramienta que permite a comerciantes aceptar pagos sin contacto y sin usar terminales físicas. Esta función convierte al celular en un lector de tarjetas, lo que agiliza las transacciones en cualquier punto de venta.
+Suscríbete a nuestro canal de WhatsApp y mantente informado desde la palma de tu mano.
+Según Apple, Tap to Pay apoya a los negocios, desde los más pequeños hasta los más grandes, a cobrar con tarjetas, Apple Pay u otras carteras digitales, eliminando así las esperas por transferencia y la experiencia de compra tanto para clientes como para vendedores.
+De acuerdo con Apple, es una función integrada en iPhone que permite aceptar pagos sin contacto mediante la tecnología NFC, donde el cliente solo aceta su tarjeta o dispositivo a la "terminal" y la operación se completa y refleja en segundos.
+Una vez completado, el pago se ve reflejado, lo que según expertos mejora la liquidez de los negocios.
+Afortunadamente, no se necesita hardware adicional, lo que reduce costos operativos y facilita la adopción en comercios pequeños.
+Se espera que más proveedores se sumen en los próximos meses.
+La herramienta ofrece ventajas claras, aunque con algunas restricciones:
+adn Noticias. Te Hablamos con la verdad. Suscríbete a nuestro canal de Telegram y lleva la información en tus manos.
+La última consola de PlayStation incluye un control inalámbrico DualSense con retroalimentación háptica.
+Un iPhone moderno y de gran calidad fotográfica, por menos de 7000 pesos.
+Este dispositivo se posiciona en Walmart como una herramienta portátil para viajeros y creadores de contenido.
+Un teléfono Samsung de gama media, accesible y con un accesorio extra.
+El dispositivo permite acceder mediante huella, contraseña, app móvil o tarjeta RFID.
+Un panel rupestre muestra escenas de dominación que podrían replantear cómo se consolidó el poder en los inicios del Antiguo Egipto.
+
+==============================
+
+SOURCE 3: https://vanguardia.com.mx/tech/tap-to-pay-en-mexico-asi-funciona-la-nueva-forma-de-cobrar-desde-tu-iphone-JH19690108
+--------------------
+Apple lanzó Tap to Pay en iPhone en México, una función que permite a los comercios aceptar pagos sin contacto directamente desde su celular, sin necesidad de terminales físicas adicionales.
+Esta herramienta convierte al iPhone en un punto de cobro, capaz de procesar pagos desde tarjetas bancarias, otros teléfonos con cartera digital o incluso smartwatches.
+De acuerdo con la compañía, “Tap to Pay en el iPhone trabaja en colaboración con plataformas de cobros, desarrolladores de apps y redes de pagos para que negocios de todos los tamaños cuenten con un sistema de cobro sin contacto sencillo con tarjetas de débito y crédito, Apple Pay y otras carteras digitales”.
+Para utilizar esta función, es necesario contar con un iPhone XS o posterior con la versión más reciente de iOS compatible. Al momento de cobrar, el comerciante solo debe pedir al cliente que acerque su dispositivo con tecnología NFC, y el pago se procesa de manera inmediata.
+Los usuarios pueden pagar con otro celular, tarjetas de crédito o débito, o smartwatches, aunque no todas las tarjetas con NFC serán compatibles desde el primer día.
+Actualmente, las plataformas habilitadas en México son Adyen, Clip, Mercado Pago y Visa Acceptance Platform, además de ser compatible con redes como Visa, Mastercard y American Express.
+La solución está diseñada para distintos sectores, ya que funciona para “negocios de todos los tamaños y rubros, desde transporte y venta minorista hasta comida, bebida, belleza y servicios profesionales”.
+En cuanto a seguridad, Apple asegura que toda la información se protege con la misma tecnología de Apple Pay. Las transacciones se cifran y se procesan mediante el Secure Element, lo que impide el acceso a datos sensibles.
+Asimismo, la empresa subraya que “no almacena números de tarjetas de crédito ni información sobre las transacciones en el dispositivo o en los servidores de Apple, por lo que tanto comerciantes como clientes tienen la garantía de que su información está a salvo”.
+Editora Web de Breaking News y Trends en el equipo de Estrategia Digital.
+Apasionada y fiel amante de los gatos, la música y los buenos momentos; miembro de la comunidad LGBT+.
+Tengo especial interés en temáticas sociales y activismo. Disfruto de la literatura; escribo cuento, crónica y un poco de poesía.
+Certificada por el Fondo de Cultura Económica para impartir talleres y clubes de difusión cultural y literatura.
+Licenciada en Letras Españolas por la Universidad Autónoma de Coahuila.
+Actualmente desarrollo una investigación sobre la violencia de género en comunidades migrantes.
+
+==============================
+
