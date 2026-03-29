@@ -9,7 +9,10 @@ async def run_app():
     print("       NEWS SCRAPER BOT v1.0")
     print("="*40)
     
-    topic = input("\nEnter the topic you want to research: ").strip()
+    if len(sys.argv) > 1:
+        topic = " ".join(sys.argv[1:]) # Toma lo que escribas después del comando
+    else:
+        topic = input("\nEnter the topic you want to research: ").strip()
     
     if not topic:
         print("Error: Topic cannot be empty.")
